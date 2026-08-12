@@ -2,7 +2,11 @@
 
 A full-stack competitive exam preparation platform for JEE and NEET aspirants, featuring MCQ-based mock tests, study notes, video lectures, a study planner, revision tracker, exam notifications, and an AI-powered chatbot for doubt solving.
 
+
+
 > **Note:** The app currently displays both "ApexPrep" (logo) and "Learnify" (subtitle) branding — looks like a rebrand in progress. Update this once the naming is finalized.
+
+
 
 
 > ⚠️ **Repo/URL check needed:** This README was originally built for the `Competitve-exam` GitHub repo (deployed at `competitve-exam.vercel.app`), but the dashboard screenshot you shared is from `jee-neet-exam.vercel.app` — which matches the *separate* "JEE & NEET Exam Prep Platform" project on your resume. Please confirm: is `Competitve-exam` the same codebase as `jee-neet-exam.vercel.app`, or are these two different repos/deployments? I've used the live URL from your screenshot below, but the repo link may need correcting.
