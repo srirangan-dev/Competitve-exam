@@ -23,8 +23,10 @@ import AIDoubtSolver   from './components/Pages/AiDoubtSolver';
 
 
 
+
 const App = () => {
   const { isAuthenticated } = useAuthStore();
+  
 
   return (
     <Router>
